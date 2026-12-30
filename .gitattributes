@@ -1,0 +1,4 @@
+# Preserve the extracted v1.4.0 source byte-for-byte, including CRLF in Windows scripts.
+* -text
+README.md text eol=lf
+.gitattributes text eol=lf
