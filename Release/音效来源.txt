@@ -1,0 +1,7 @@
+柿间 1.1.1  /  点击音效
+橡皮鸭·快速回弹（C） / Duck Toy Sounds — The-Sacha-Rush, Freesound #454575, 2018-12-18
+https://freesound.org/people/The-Sacha-Rush/sounds/454575/
+CC0 1.0 Universal · https://creativecommons.org/publicdomain/zero/1.0/
+截取作者公开预览的 1.397–1.713 秒，滤波、淡入淡出和电平调整后分为按下、松开两段。
+轻点挤压和固定拖动松手回弹共用上述 C 音效。
+仅上述音频素材采用 CC0，不代表程序、用户导入内容或 Unity 运行库的许可。

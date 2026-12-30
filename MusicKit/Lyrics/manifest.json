@@ -1,0 +1,1 @@
+{"api":2,"id":"shijian.pet.lyrics","name":"歌词气泡","version":"1.1.0","description":"跟随音乐遥控器和当前播放器，逐句同步本地 LRC。纯音乐、无歌词或空行显示动态音符。","entry":"LyricBubble","assembly":"LyricBubble.dll","permissions":["window","storage","pet.lyrics"]}

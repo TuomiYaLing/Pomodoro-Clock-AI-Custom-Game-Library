@@ -1,0 +1,1 @@
+{"api":2,"id":"shijian.music.system","name":"音乐遥控器","version":"1.1.1","description":"启用即暂停本地音乐，原桌面音乐条自动切换为系统播放器；无会话时等待，切回本地或停用时恢复原歌单。","entry":"Remote","assembly":"Remote.dll","permissions":["window","system.media","system.desktop"]}

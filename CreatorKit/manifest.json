@@ -1,0 +1,1 @@
+{"api":2,"id":"example.breathe","name":"呼吸伙伴","version":"1.0.0","description":"播放音乐时轻轻呼吸，不读取音频，也不移动桌宠。","entry":"Breathing","assembly":"Breathing.dll","permissions":["window","pet.transform"]}

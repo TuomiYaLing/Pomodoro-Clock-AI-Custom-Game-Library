@@ -1,0 +1,1 @@
+{"api":2,"id":"shijian.pet.rhythm","name":"节拍弹弹","version":"1.2.0","description":"普通模式跟随混音频段，狂欢模式支持自定义速度、变形和随机停留。自动律动无声，手动交互保留音效。","entry":"Rhythm","assembly":"Rhythm.dll","permissions":["window","storage","pet.transform","pet.move","audio.bands"]}

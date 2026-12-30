@@ -16,6 +16,17 @@ Shijian is a player-extensible Windows desktop Pomodoro clock and custom game li
 
 三份压缩包都随本仓库的 `v1.4.0` 标签一并保存。玩家制作插件不需要 Unity 或完整工程源码，从**玩家开发包**开始即可。
 
+### 在线浏览源码
+
+仓库根目录已按压缩包内的原始路径展开同一份 v1.4.0 Unity 源码，方便直接在线阅读和检索，也让 GitHub 能自动统计仓库的语言构成：
+
+- `Assets/`：Unity 番茄计时场景与脚本。
+- `Native/`：桌宠透明窗口、桌面托盘、设置、音乐与插件运行时。
+- `Host/`、`CreatorKit/`：扩展宿主、本地预检器、示例插件与构建脚本。
+- `MusicKit/`、`Tests/`：音乐扩展、网页播放桥接与测试源码。
+
+展开文件与源码 ZIP 内容一致；需要完整构建环境时，请下载源码 ZIP 并按其中的 `BUILD.md` 操作。
+
 ## 快速开始
 
 1. 下载并**完整解压** `柿间-v1.4.0-Windows-x64.zip` 到一个独立、普通用户可写的文件夹。不要直接在压缩包里运行，也不要只移动 `柿间.exe`。

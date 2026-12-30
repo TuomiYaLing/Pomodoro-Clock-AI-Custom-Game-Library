@@ -1,0 +1,10 @@
+{
+  "api": 2,
+  "id": "shijian.garden",
+  "name": "窗台花园",
+  "version": "1.0.0",
+  "description": "给植物取名，轻触伙伴收集水滴，浇水、开花和收获。专注结束会获得额外水滴。",
+  "entry": "Garden.Flower",
+  "assembly": "Garden.dll",
+  "permissions": ["window", "storage", "pet"]
+}

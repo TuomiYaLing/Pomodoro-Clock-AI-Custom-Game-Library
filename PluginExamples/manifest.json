@@ -1,0 +1,13 @@
+{
+  "api": 1,
+  "id": "shijian.leaf",
+  "name": "小叶子 · 专注陪伴",
+  "version": "1.0.0",
+  "rules": [
+    {"on":"focus","say":"第 {round} 轮，陪你一起{phase}！","plate":"#D9F1DD","seconds":4},
+    {"on":"touch","say":"收到第 {count} 次摸摸！","plate":"#FFE1C4","seconds":3},
+    {"on":"touch","every":3,"say":"集齐三次摸摸，送你一片叶子！","plate":"#CAEDD0","seconds":4},
+    {"on":"rest","say":"放松肩膀，看看远处吧。","plate":"#CBE8FF","seconds":6},
+    {"on":"complete","say":"今天的专注任务完成啦！","plate":"#FFEDAD","seconds":6}
+  ]
+}

@@ -1,0 +1,1 @@
+{"api":3,"id":"example.lime","version":"1.0.0","name":"青柚团子 · 眨眼换装","avatar":"idle","pressed":"tap","sprites":[{"id":"idle","fps":5,"frames":["lime.png","lime.png","lime.png","lime.png","lime.png","lime.png","lime.png","lime.png","lime.png","blink.png"]},{"id":"tap","fps":6,"frames":["smile.png","smile.png","blink.png"]}]}
